@@ -1,0 +1,14 @@
+Server: nginx/1.20.2
+Date: Thu, 29 May 2025 13:58:55 GMT
+Content-Type: text/html
+Last-Modified: Tue, 13 May 2025 03:56:53 GMT
+Vary: Accept-Encoding
+Etag: W/"6822c305-542f"
+Content-Security-Policy: default-src 'self'  'unsafe-inline' recv1.conac.cn dcs.conac.cn s4.cnzz.com hm.baidu.com qcloud.rtc.qq.com trtc-1252463788.file.myqcloud.com bk.rtc.qq.com pingjs.qq.com 'unsafe-eval' blob: data: ;img-src * data:; connect-src *;
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: X-Requested-With
+Access-Control-Allow-Methods: GET,POST,OPTIONS
+Cache-Control: no-cache
+X-Frame-Options: SAMEORIGIN
+Content-Encoding: gzip

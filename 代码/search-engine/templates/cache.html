@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网页快照 - {{ title }}</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; }
+        .cache-header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .cache-info {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            margin: 0;
+            font-size: 14px;
+            border-radius: 0;
+        }
+        .cache-meta {
+            color: white;
+            font-size: 13px;
+            margin-top: 10px;
+        }
+        .cache-content {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .back-link {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 20px;
+            margin-right: 15px;
+            transition: background 0.3s;
+        }
+        .back-link:hover { 
+            background: rgba(255,255,255,0.3); 
+            color: white; 
+            text-decoration: none; 
+        }
+        .original-link {
+            color: white;
+            text-decoration: underline;
+        }
+        .original-link:hover { 
+            color: #f0f0f0; 
+        }
+        .job-title {
+            color: #2c5aa0;
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4facfe;
+            padding-bottom: 10px;
+        }
+        .job-meta {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #4facfe;
+        }
+        .job-content {
+            line-height: 1.8;
+            font-size: 1.05em;
+            color: #333;
+        }
+        .job-section {
+            margin: 25px 0;
+            padding: 20px;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+        }
+        .job-section h3 {
+            color: #495057;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="cache-header">
+        <div>
+            <a href="javascript:history.back()" class="back-link">返回搜索结果</a>
+            <a href="{{ url }}" target="_blank" class="original-link">访问原始页面</a>
+        </div>
+        
+        <div class="cache-info">
+            <strong>网页快照</strong> - 这是搜索引擎保存的网页内容快照，显示爬虫抓取时的页面信息
+        </div>
+        
+        <div class="cache-meta">
+            <strong>抓取时间:</strong> {{ crawl_time }} | 
+            <strong>快照生成:</strong> {{ snapshot_time }}
+        </div>
+    </div>
+    
+    <div class="cache-content">
+        <div class="job-title">{{ title }}</div>
+        
+        <div class="job-meta">
+            <div><strong>原始链接:</strong> <a href="{{ url }}" target="_blank">{{ url }}</a></div>
+            <div><strong>工作地点:</strong> {{ location }}</div>
+            <div><strong>职位类别:</strong> {{ category }}</div>
+            <div><strong>发布时间:</strong> {{ crawl_time }}</div>
+        </div>
+        
+        <div class="job-section">
+            <h3>职位描述</h3>
+            <div class="job-content">{{ description }}</div>
+        </div>
+        
+        <div class="job-section">
+            <h3>快照说明</h3>
+            <p><strong>注意:</strong> 实际的原始网页内容可能已经更新或删除，快照内容仅供参考。</p>
+        </div>
+    </div>
+</body>
+</html>

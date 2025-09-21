@@ -1,0 +1,14 @@
+Server: nginx
+Date: Thu, 29 May 2025 13:57:17 GMT
+Content-Type: text/html;charset=UTF-8
+Vary: Accept-Encoding
+Content-Security-Policy: default-src 'unsafe-inline' 'unsafe-eval' 'self' data: www.tjbys.com https://zc1.tjtalents.com.cn/ https://api.map.baidu.com/ https://dcs.conac.cn/ http://www.mohrss.gov.cn/ https://www.tjrc.com.cn/ https://new.tjrc.com.cn/ https://www.tjtalents.com.cn/ https://new.tjtalents.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjtalents.com.cn/ https://zxbm.tjtalents.com.cn/ *.tjrc.com.cn/ *.tjtalents.com.cn/; frame-ancestors 'self' www.tjbys.com ;
+X-Webkit-Csp: default-src 'unsafe-inline' 'unsafe-eval' 'self' data: www.tjbys.com https://zc1.tjtalents.com.cn/ https://api.map.baidu.com/ https://dcs.conac.cn/ http://www.mohrss.gov.cn/ https://www.tjrc.com.cn/ https://new.tjrc.com.cn/ https://www.tjtalents.com.cn/ https://new.tjtalents.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjtalents.com.cn/ https://zxbm.tjtalents.com.cn/ *.tjrc.com.cn/ *.tjtalents.com.cn/; frame-ancestors 'self' www.tjbys.com ;
+X-Content-Security-Policy: default-src 'unsafe-inline' 'unsafe-eval' 'self' data: www.tjbys.com https://zc1.tjtalents.com.cn/ https://api.map.baidu.com/ https://dcs.conac.cn/ http://www.mohrss.gov.cn/ https://www.tjrc.com.cn/ https://new.tjrc.com.cn/ https://www.tjtalents.com.cn/ https://new.tjtalents.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjrc.com.cn/ https://htgl.tjtalents.com.cn/ https://zxbm.tjtalents.com.cn/ *.tjrc.com.cn/ *.tjtalents.com.cn/; frame-ancestors 'self' www.tjbys.com ;
+Cache-Control: no-cache
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Content-Language: zh-CN
+Content-Encoding: gzip

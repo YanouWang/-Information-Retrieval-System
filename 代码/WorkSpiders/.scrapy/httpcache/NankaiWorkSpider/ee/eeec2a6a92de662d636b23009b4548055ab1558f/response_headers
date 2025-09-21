@@ -1,0 +1,17 @@
+Server: none
+Date: Thu, 29 May 2025 13:55:30 GMT
+Content-Type: text/html;charset=UTF-8
+X-Powered-By: Servlet/3.0 JSP/2.2 (Apache Tomcat/7.0.92 Java/Oracle Corporation/1.8.0_151-b12)
+Set-Cookie: JSESSIONID=1657F026B593573AB423CA0D7B9CFCE1; Path=/jyxt; HttpOnly
+Set-Cookie: route=80aa43ebcf17046c2b8bba32d7b384f2; Path=/
+P3P: CP=CAO PSA OUR
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Credentials: true
+Content-Language: zh-CN
+Backendip: 192.168.0.3:8080
+X-Frame-Options: ALLOWALL
+Pragma: no-cache
+Access-Control-Allow-Origin: *
+Content-Encoding: gzip

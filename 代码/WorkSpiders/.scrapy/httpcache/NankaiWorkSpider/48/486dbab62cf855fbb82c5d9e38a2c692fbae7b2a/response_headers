@@ -1,0 +1,8 @@
+Server: nginx/1.24.0
+Date: Thu, 29 May 2025 13:56:25 GMT
+Content-Type: text/html;charset=UTF-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Origin,Content-Type,Content-Length,Content-Disposition,Authorization,Accept,X-Requested-With,token,authorization
+Access-Control-Allow-Methods: PUT,POST,GET,DELETE,OPTIONS
+Content-Language: zh-CN
+Content-Encoding: gzip

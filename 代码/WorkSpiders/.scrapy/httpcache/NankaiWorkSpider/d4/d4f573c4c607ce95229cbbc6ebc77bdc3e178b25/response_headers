@@ -1,0 +1,24 @@
+Date: Thu, 29 May 2025 13:55:46 GMT
+Content-Type: text/html; charset=UTF-8
+Cf-Ray: 94767dc539553efd-LAX
+Server: cloudflare
+Content-Encoding: br
+Strict-Transport-Security: max-age=31536000
+Vary: Accept-Encoding
+Vary: Cookie
+Last-Modified: Thu, 29 May 2025 13:48:31 GMT
+Cache-Control: max-age=174, must-revalidate
+X-Nananana: Batcache-Hit
+Host-Header: wpcloud
+Cf-Edge-Cache: cache,platform=wordpress
+X-Pingback: https://www.ncss.com/xmlrpc.php
+Link: <https://www.ncss.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://www.ncss.com/wp-json/wp/v2/pages/7566>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://www.ncss.com/>; rel=shortlink
+X-Ac: 3.bur _atomic_bur STALE
+Alt-Svc: h3=":443"; ma=86400
+Cf-Cache-Status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfL4;desc="?proto=TCP&rtt=893581&min_rtt=893581&rtt_var=446790&sent=5&recv=7&lost=0&retrans=1&sent_bytes=3903&recv_bytes=2081&delivery_rate=4901&cwnd=235&unsent_bytes=0&cid=4139f3b35882ffcf&ts=948&x=0"
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=f7FSgKbYNRsqBBwnVTP7jXOHS2SMJNAvqRA8oFB6sG3G6ltECVLsOYOffUassEs5ErNFZb9bO9pExjtnP8nGkUsqIMBJD%2FHT%2FiSvK7URNaRF2no1FDDShlK6aK6OnZM%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}

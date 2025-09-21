@@ -1,0 +1,547 @@
+2025-05-30 17:05:44,345 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 17:05:44,345 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 17:05:44,373 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 17:05:50,296 - WARNING -  * Debugger is active!
+2025-05-30 17:05:50,309 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 17:06:14,036 - INFO - 127.0.0.1 - - [30/May/2025 17:06:14] "GET / HTTP/1.1" 200 -
+2025-05-30 17:06:14,162 - INFO - 127.0.0.1 - - [30/May/2025 17:06:14] "GET /test HTTP/1.1" 200 -
+2025-05-30 17:06:14,295 - INFO - 127.0.0.1 - - [30/May/2025 17:06:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-30 17:06:50,008 - INFO - 127.0.0.1 - - [30/May/2025 17:06:50] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:07:41,036 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 17:07:41,036 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 17:07:41,063 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 17:07:41,973 - WARNING -  * Debugger is active!
+2025-05-30 17:07:41,986 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 17:08:11,370 - INFO - 127.0.0.1 - - [30/May/2025 17:08:11] "GET / HTTP/1.1" 200 -
+2025-05-30 17:08:11,378 - INFO - 127.0.0.1 - - [30/May/2025 17:08:11] "GET / HTTP/1.1" 200 -
+2025-05-30 17:08:12,582 - INFO - 127.0.0.1 - - [30/May/2025 17:08:12] "GET / HTTP/1.1" 200 -
+2025-05-30 17:08:13,071 - INFO - 127.0.0.1 - - [30/May/2025 17:08:13] "GET /status HTTP/1.1" 200 -
+2025-05-30 17:08:13,453 - INFO - 127.0.0.1 - - [30/May/2025 17:08:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-30 17:08:13,607 - INFO - 127.0.0.1 - - [30/May/2025 17:08:13] "GET /status HTTP/1.1" 200 -
+2025-05-30 17:08:13,693 - INFO - 127.0.0.1 - - [30/May/2025 17:08:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-30 17:08:14,030 - INFO - 127.0.0.1 - - [30/May/2025 17:08:14] "GET /status HTTP/1.1" 200 -
+2025-05-30 17:08:24,591 - INFO - 127.0.0.1 - - [30/May/2025 17:08:24] "GET / HTTP/1.1" 200 -
+2025-05-30 17:08:24,731 - INFO - 127.0.0.1 - - [30/May/2025 17:08:24] "GET /status HTTP/1.1" 200 -
+2025-05-30 17:08:36,929 - INFO - {"timestamp": "2025-05-30 17:08:36", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 17:08:36,930 - INFO - 127.0.0.1 - - [30/May/2025 17:08:36] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:08:51,975 - INFO - {"timestamp": "2025-05-30 17:08:51", "query_type": "basic_search", "query_text": "南开", "results_count": 1, "user_ip": "127.0.0.1"}
+2025-05-30 17:08:51,975 - INFO - 127.0.0.1 - - [30/May/2025 17:08:51] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:08:56,825 - INFO - {"timestamp": "2025-05-30 17:08:56", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 17:08:56,825 - INFO - 127.0.0.1 - - [30/May/2025 17:08:56] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:09:18,067 - INFO - {"timestamp": "2025-05-30 17:09:18", "query_type": "document_search", "query_text": "天津", "results_count": 298, "user_ip": "127.0.0.1"}
+2025-05-30 17:09:18,067 - INFO - 127.0.0.1 - - [30/May/2025 17:09:18] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:09:33,034 - INFO - {"timestamp": "2025-05-30 17:09:33", "query_type": "phrase_search", "query_text": "天津", "results_count": 91, "user_ip": "127.0.0.1"}
+2025-05-30 17:09:33,035 - INFO - 127.0.0.1 - - [30/May/2025 17:09:33] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:09:40,400 - INFO - {"timestamp": "2025-05-30 17:09:40", "query_type": "wildcard_search", "query_text": "天*", "results_count": 2083, "user_ip": "127.0.0.1"}
+2025-05-30 17:09:40,401 - INFO - 127.0.0.1 - - [30/May/2025 17:09:40] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:09:49,457 - INFO - {"timestamp": "2025-05-30 17:09:49", "query_type": "wildcard_search", "query_text": "天？", "results_count": 0, "user_ip": "127.0.0.1"}
+2025-05-30 17:09:49,457 - INFO - 127.0.0.1 - - [30/May/2025 17:09:49] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:28:18,740 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 17:28:18,740 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 17:28:18,786 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 17:28:19,743 - WARNING -  * Debugger is active!
+2025-05-30 17:28:19,771 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 17:28:41,239 - INFO -  * Detected change in 'C:\\Users\\20825\\Desktop\\Web-Serach-Engine-master\\search-engine\\web_search.py', reloading
+2025-05-30 17:28:42,888 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 17:28:44,489 - WARNING -  * Debugger is active!
+2025-05-30 17:28:44,505 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 17:28:49,174 - INFO - 127.0.0.1 - - [30/May/2025 17:28:49] "GET / HTTP/1.1" 200 -
+2025-05-30 17:28:49,354 - INFO - 127.0.0.1 - - [30/May/2025 17:28:49] "GET /status HTTP/1.1" 200 -
+2025-05-30 17:29:00,214 - INFO - {"timestamp": "2025-05-30 17:29:00", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 17:29:00,216 - INFO - 127.0.0.1 - - [30/May/2025 17:29:00] "POST /search HTTP/1.1" 200 -
+2025-05-30 17:29:06,681 - INFO - 127.0.0.1 - - [30/May/2025 17:29:06] "GET /cache/extracted_17 HTTP/1.1" 200 -
+2025-05-30 17:32:12,903 - INFO - 127.0.0.1 - - [30/May/2025 17:32:12] "GET /cache/extracted_17 HTTP/1.1" 200 -
+2025-05-30 18:06:27,923 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 18:06:27,923 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 18:06:27,957 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 18:06:30,600 - WARNING -  * Debugger is active!
+2025-05-30 18:06:30,628 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 18:06:49,182 - INFO - 127.0.0.1 - - [30/May/2025 18:06:49] "GET / HTTP/1.1" 200 -
+2025-05-30 18:06:49,363 - INFO - 127.0.0.1 - - [30/May/2025 18:06:49] "GET /status HTTP/1.1" 200 -
+2025-05-30 18:06:57,072 - INFO - {"timestamp": "2025-05-30 18:06:57", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 18:06:57,088 - INFO - 127.0.0.1 - - [30/May/2025 18:06:57] "POST /search HTTP/1.1" 200 -
+2025-05-30 18:07:05,712 - INFO - {"timestamp": "2025-05-30 18:07:05", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 18:07:05,728 - INFO - 127.0.0.1 - - [30/May/2025 18:07:05] "POST /search HTTP/1.1" 200 -
+2025-05-30 18:07:12,757 - INFO - 127.0.0.1 - - [30/May/2025 18:07:12] "GET /cache/extracted_861 HTTP/1.1" 200 -
+2025-05-30 20:02:20,311 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 20:02:20,311 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 20:02:20,345 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 20:02:22,136 - WARNING -  * Debugger is active!
+2025-05-30 20:02:22,155 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 20:02:35,821 - INFO - 127.0.0.1 - - [30/May/2025 20:02:35] "GET / HTTP/1.1" 200 -
+2025-05-30 20:02:35,874 - INFO - 127.0.0.1 - - [30/May/2025 20:02:35] "[33mGET /static/css/style.css HTTP/1.1[0m" 404 -
+2025-05-30 20:02:36,041 - INFO - 127.0.0.1 - - [30/May/2025 20:02:36] "[33mGET /static/js/app.js HTTP/1.1[0m" 404 -
+2025-05-30 20:02:52,691 - INFO - 127.0.0.1 - - [30/May/2025 20:02:52] "GET / HTTP/1.1" 200 -
+2025-05-30 20:02:52,941 - INFO - 127.0.0.1 - - [30/May/2025 20:02:52] "[33mGET /static/css/style.css HTTP/1.1[0m" 404 -
+2025-05-30 20:02:52,957 - INFO - 127.0.0.1 - - [30/May/2025 20:02:52] "[33mGET /static/js/app.js HTTP/1.1[0m" 404 -
+2025-05-30 20:13:04,354 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 20:13:04,354 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 20:13:04,398 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 20:13:06,093 - WARNING -  * Debugger is active!
+2025-05-30 20:13:06,114 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 20:13:23,830 - INFO - 127.0.0.1 - - [30/May/2025 20:13:23] "GET / HTTP/1.1" 200 -
+2025-05-30 20:13:24,128 - INFO - 127.0.0.1 - - [30/May/2025 20:13:24] "GET /check_login HTTP/1.1" 200 -
+2025-05-30 20:13:24,134 - INFO - 127.0.0.1 - - [30/May/2025 20:13:24] "GET /status HTTP/1.1" 200 -
+2025-05-30 20:22:50,009 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 20:22:50,009 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 20:22:50,037 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 20:22:51,349 - WARNING -  * Debugger is active!
+2025-05-30 20:22:51,370 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 20:23:04,519 - INFO - 127.0.0.1 - - [30/May/2025 20:23:04] "GET / HTTP/1.1" 200 -
+2025-05-30 20:23:04,702 - INFO - 127.0.0.1 - - [30/May/2025 20:23:04] "GET /check_login HTTP/1.1" 200 -
+2025-05-30 20:23:04,769 - INFO - 127.0.0.1 - - [30/May/2025 20:23:04] "GET /status HTTP/1.1" 200 -
+2025-05-30 20:23:27,647 - INFO - 127.0.0.1 - - [30/May/2025 20:23:27] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:42,457 - INFO - 127.0.0.1 - - [30/May/2025 20:23:42] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:42,489 - INFO - 127.0.0.1 - - [30/May/2025 20:23:42] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:45,756 - INFO - 127.0.0.1 - - [30/May/2025 20:23:45] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:47,745 - INFO - 127.0.0.1 - - [30/May/2025 20:23:47] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:51,678 - INFO - 127.0.0.1 - - [30/May/2025 20:23:51] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:54,073 - INFO - 127.0.0.1 - - [30/May/2025 20:23:54] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:54,208 - INFO - 127.0.0.1 - - [30/May/2025 20:23:54] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:54,216 - INFO - 127.0.0.1 - - [30/May/2025 20:23:54] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:23:55,579 - INFO - 127.0.0.1 - - [30/May/2025 20:23:55] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:24:11,011 - INFO - 127.0.0.1 - - [30/May/2025 20:24:11] "POST /login HTTP/1.1" 200 -
+2025-05-30 20:31:47,717 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 20:31:47,717 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 20:31:47,805 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 20:31:49,690 - WARNING -  * Debugger is active!
+2025-05-30 20:31:49,729 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 20:31:59,578 - INFO - 127.0.0.1 - - [30/May/2025 20:31:59] "GET / HTTP/1.1" 200 -
+2025-05-30 20:31:59,776 - INFO - 127.0.0.1 - - [30/May/2025 20:31:59] "GET /status HTTP/1.1" 200 -
+2025-05-30 20:32:14,204 - INFO - 127.0.0.1 - - [30/May/2025 20:32:14] "GET / HTTP/1.1" 200 -
+2025-05-30 20:32:14,512 - INFO - 127.0.0.1 - - [30/May/2025 20:32:14] "GET /status HTTP/1.1" 200 -
+2025-05-30 20:32:18,216 - INFO - {"timestamp": "2025-05-30 20:32:18", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 20:32:18,258 - INFO - 127.0.0.1 - - [30/May/2025 20:32:18] "POST /search HTTP/1.1" 200 -
+2025-05-30 20:44:10,872 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 20:44:10,872 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 20:44:10,920 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 20:44:12,384 - WARNING -  * Debugger is active!
+2025-05-30 20:44:12,526 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 20:44:24,344 - INFO - 127.0.0.1 - - [30/May/2025 20:44:24] "GET / HTTP/1.1" 200 -
+2025-05-30 20:44:24,600 - INFO - 127.0.0.1 - - [30/May/2025 20:44:24] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-05-30 20:44:24,628 - INFO - 127.0.0.1 - - [30/May/2025 20:44:24] "GET /check_login HTTP/1.1" 200 -
+2025-05-30 20:44:24,938 - INFO - 127.0.0.1 - - [30/May/2025 20:44:24] "GET /status HTTP/1.1" 200 -
+2025-05-30 20:44:29,848 - INFO - {"timestamp": "2025-05-30 20:44:29", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 20:44:29,852 - INFO - 127.0.0.1 - - [30/May/2025 20:44:29] "POST /search HTTP/1.1" 200 -
+2025-05-30 20:45:06,736 - INFO - 127.0.0.1 - - [30/May/2025 20:45:06] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:45:18,191 - INFO - 127.0.0.1 - - [30/May/2025 20:45:18] "POST /login HTTP/1.1" 200 -
+2025-05-30 20:45:36,018 - INFO - 127.0.0.1 - - [30/May/2025 20:45:36] "POST /register HTTP/1.1" 200 -
+2025-05-30 20:45:49,261 - INFO - 127.0.0.1 - - [30/May/2025 20:45:49] "POST /login HTTP/1.1" 200 -
+2025-05-30 21:00:25,561 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:00:25,561 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:00:25,599 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:00:27,880 - WARNING -  * Debugger is active!
+2025-05-30 21:00:27,898 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:00:38,835 - INFO - 127.0.0.1 - - [30/May/2025 21:00:38] "GET / HTTP/1.1" 200 -
+2025-05-30 21:00:39,071 - INFO - 127.0.0.1 - - [30/May/2025 21:00:39] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-05-30 21:00:39,107 - INFO - 127.0.0.1 - - [30/May/2025 21:00:39] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:00:46,709 - INFO - {"timestamp": "2025-05-30 21:00:46", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:00:46,744 - INFO - 127.0.0.1 - - [30/May/2025 21:00:46] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:00:57,213 - INFO - 127.0.0.1 - - [30/May/2025 21:00:57] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:02:02,620 - INFO -  * Detected change in 'C:\\Users\\20825\\Desktop\\Web-Serach-Engine-master\\search-engine\\search_engine.py', reloading
+2025-05-30 21:02:02,622 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-05-30 21:02:02,624 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py', reloading
+2025-05-30 21:02:02,693 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-05-30 21:02:02,697 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\config.py', reloading
+2025-05-30 21:02:02,700 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-05-30 21:02:02,700 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-05-30 21:02:02,702 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-05-30 21:02:02,703 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-05-30 21:02:02,703 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-05-30 21:02:02,703 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\typing.py', reloading
+2025-05-30 21:02:02,705 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-05-30 21:02:02,706 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-05-30 21:02:02,706 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-05-30 21:02:02,706 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-05-30 21:02:02,710 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-05-30 21:02:02,710 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-05-30 21:02:02,710 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-05-30 21:02:02,713 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-05-30 21:02:02,714 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\_internal.py', reloading
+2025-05-30 21:02:02,716 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-05-30 21:02:02,716 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\user_agent.py', reloading
+2025-05-30 21:02:02,719 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\datetime.py', reloading
+2025-05-30 21:02:02,719 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\_pydatetime.py', reloading
+2025-05-30 21:02:02,722 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\datastructures\\headers.py', reloading
+2025-05-30 21:02:02,727 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\__init__.py', reloading
+2025-05-30 21:02:02,727 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\signals.py', reloading
+2025-05-30 21:02:02,731 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\__init__.py', reloading
+2025-05-30 21:02:02,731 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\exceptions.py', reloading
+2025-05-30 21:02:02,733 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-05-30 21:02:02,733 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\hashlib.py', reloading
+2025-05-30 21:02:02,735 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\__init__.py', reloading
+2025-05-30 21:02:02,735 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\item.py', reloading
+2025-05-30 21:02:02,737 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\spiders\\__init__.py', reloading
+2025-05-30 21:02:02,737 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\adapter.py', reloading
+2025-05-30 21:02:02,739 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\utils.py', reloading
+2025-05-30 21:02:02,740 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\utils\\trackref.py', reloading
+2025-05-30 21:02:02,740 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\re\\__init__.py', reloading
+2025-05-30 21:02:02,742 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\request\\__init__.py', reloading
+2025-05-30 21:02:02,745 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\settings\\__init__.py', reloading
+2025-05-30 21:02:02,745 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\utils\\log.py', reloading
+2025-05-30 21:02:02,747 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\twisted\\python\\failure.py', reloading
+2025-05-30 21:02:02,747 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\response\\__init__.py', reloading
+2025-05-30 21:02:02,747 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\glob.py', reloading
+2025-05-30 21:02:03,061 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:02:04,609 - WARNING -  * Debugger is active!
+2025-05-30 21:02:04,631 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:03:44,628 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:03:44,628 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:03:44,665 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:03:45,630 - WARNING -  * Debugger is active!
+2025-05-30 21:03:45,645 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:04:07,248 - INFO - 127.0.0.1 - - [30/May/2025 21:04:07] "GET / HTTP/1.1" 200 -
+2025-05-30 21:04:07,508 - INFO - 127.0.0.1 - - [30/May/2025 21:04:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:04:07,546 - INFO - 127.0.0.1 - - [30/May/2025 21:04:07] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:07:24,677 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:07:24,677 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:07:24,707 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:07:26,897 - WARNING -  * Debugger is active!
+2025-05-30 21:07:26,913 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:07:37,131 - INFO - 127.0.0.1 - - [30/May/2025 21:07:37] "GET / HTTP/1.1" 200 -
+2025-05-30 21:07:37,345 - INFO - 127.0.0.1 - - [30/May/2025 21:07:37] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:07:37,391 - INFO - 127.0.0.1 - - [30/May/2025 21:07:37] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:07:45,059 - INFO - {"timestamp": "2025-05-30 21:07:45", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:07:45,065 - INFO - 127.0.0.1 - - [30/May/2025 21:07:45] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:07:49,705 - INFO - 127.0.0.1 - - [30/May/2025 21:07:49] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:08:04,960 - INFO - 127.0.0.1 - - [30/May/2025 21:08:04] "GET / HTTP/1.1" 200 -
+2025-05-30 21:08:05,009 - INFO - 127.0.0.1 - - [30/May/2025 21:08:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:08:05,202 - INFO - 127.0.0.1 - - [30/May/2025 21:08:05] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:08:14,118 - INFO - {"timestamp": "2025-05-30 21:08:14", "query_type": "basic_search", "query_text": "北京", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:08:14,122 - INFO - 127.0.0.1 - - [30/May/2025 21:08:14] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:08:41,428 - INFO - 127.0.0.1 - - [30/May/2025 21:08:41] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:08:58,794 - INFO - 127.0.0.1 - - [30/May/2025 21:08:58] "GET /cache/extracted_18 HTTP/1.1" 200 -
+2025-05-30 21:09:06,686 - INFO - 127.0.0.1 - - [30/May/2025 21:09:06] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:10:25,334 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:10:25,338 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:10:25,372 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:10:26,970 - WARNING -  * Debugger is active!
+2025-05-30 21:10:26,986 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:10:38,645 - INFO - 127.0.0.1 - - [30/May/2025 21:10:38] "GET / HTTP/1.1" 200 -
+2025-05-30 21:10:38,801 - INFO - 127.0.0.1 - - [30/May/2025 21:10:38] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:10:38,886 - INFO - 127.0.0.1 - - [30/May/2025 21:10:38] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:10:43,418 - INFO - {"timestamp": "2025-05-30 21:10:43", "query_type": "basic_search", "query_text": "北京", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:10:43,518 - INFO - 127.0.0.1 - - [30/May/2025 21:10:43] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:10:44,659 - INFO - 127.0.0.1 - - [30/May/2025 21:10:44] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:10:53,515 - INFO - {"timestamp": "2025-05-30 21:10:53", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:10:53,560 - INFO - 127.0.0.1 - - [30/May/2025 21:10:53] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:10:54,470 - INFO - 127.0.0.1 - - [30/May/2025 21:10:54] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:11:08,327 - INFO - 127.0.0.1 - - [30/May/2025 21:11:08] "GET /cache/extracted_17 HTTP/1.1" 200 -
+2025-05-30 21:11:47,524 - INFO - 127.0.0.1 - - [30/May/2025 21:11:47] "GET /cache/extracted_25 HTTP/1.1" 200 -
+2025-05-30 21:11:54,719 - INFO - 127.0.0.1 - - [30/May/2025 21:11:54] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:12:09,678 - INFO - {"timestamp": "2025-05-30 21:12:09", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:12:09,693 - INFO - 127.0.0.1 - - [30/May/2025 21:12:09] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:12:12,965 - INFO - 127.0.0.1 - - [30/May/2025 21:12:12] "GET /cache/extracted_861 HTTP/1.1" 200 -
+2025-05-30 21:12:23,477 - INFO - 127.0.0.1 - - [30/May/2025 21:12:23] "GET /cache/extracted_86 HTTP/1.1" 200 -
+2025-05-30 21:12:32,277 - INFO - {"timestamp": "2025-05-30 21:12:32", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:12:32,315 - INFO - 127.0.0.1 - - [30/May/2025 21:12:32] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:12:44,461 - INFO - 127.0.0.1 - - [30/May/2025 21:12:44] "GET /cache/extracted_25 HTTP/1.1" 200 -
+2025-05-30 21:12:50,495 - INFO - {"timestamp": "2025-05-30 21:12:50", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:12:50,529 - INFO - 127.0.0.1 - - [30/May/2025 21:12:50] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:12:52,961 - INFO - {"timestamp": "2025-05-30 21:12:52", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:12:52,989 - INFO - 127.0.0.1 - - [30/May/2025 21:12:52] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:21:44,662 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:21:44,664 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:21:44,695 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:21:46,041 - WARNING -  * Debugger is active!
+2025-05-30 21:21:46,056 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:21:54,526 - INFO - 127.0.0.1 - - [30/May/2025 21:21:54] "GET / HTTP/1.1" 200 -
+2025-05-30 21:21:54,768 - INFO - 127.0.0.1 - - [30/May/2025 21:21:54] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-05-30 21:21:54,801 - INFO - 127.0.0.1 - - [30/May/2025 21:21:54] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:22:25,179 - INFO - {"timestamp": "2025-05-30 21:22:25", "query_type": "basic_search", "query_text": "医院", "results_count": 0, "user_ip": "127.0.0.1"}
+2025-05-30 21:22:25,193 - INFO - 127.0.0.1 - - [30/May/2025 21:22:25] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:26:12,493 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:26:12,493 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:26:12,519 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:26:13,495 - WARNING -  * Debugger is active!
+2025-05-30 21:26:13,508 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:26:23,511 - INFO - 127.0.0.1 - - [30/May/2025 21:26:23] "GET / HTTP/1.1" 200 -
+2025-05-30 21:26:23,729 - INFO - 127.0.0.1 - - [30/May/2025 21:26:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:26:23,767 - INFO - 127.0.0.1 - - [30/May/2025 21:26:23] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:26:27,696 - INFO - 127.0.0.1 - - [30/May/2025 21:26:27] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:26:27,983 - INFO - 127.0.0.1 - - [30/May/2025 21:26:27] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:26:28,071 - INFO - {"timestamp": "2025-05-30 21:26:28", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:26:28,081 - INFO - {"timestamp": "2025-05-30 21:26:28", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:26:28,111 - INFO - 127.0.0.1 - - [30/May/2025 21:26:28] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:26:28,145 - INFO - 127.0.0.1 - - [30/May/2025 21:26:28] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:26:36,821 - INFO - 127.0.0.1 - - [30/May/2025 21:26:36] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:26:37,551 - INFO - 127.0.0.1 - - [30/May/2025 21:26:37] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:26:37,805 - INFO - {"timestamp": "2025-05-30 21:26:37", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:26:37,855 - INFO - 127.0.0.1 - - [30/May/2025 21:26:37] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:26:37,875 - INFO - {"timestamp": "2025-05-30 21:26:37", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:26:37,903 - INFO - 127.0.0.1 - - [30/May/2025 21:26:37] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:26:40,000 - INFO - 127.0.0.1 - - [30/May/2025 21:26:40] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:26:47,260 - INFO - 127.0.0.1 - - [30/May/2025 21:26:47] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:28:04,867 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:28:04,867 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:28:04,902 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:28:06,139 - WARNING -  * Debugger is active!
+2025-05-30 21:28:06,154 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:28:18,266 - INFO - 127.0.0.1 - - [30/May/2025 21:28:18] "GET / HTTP/1.1" 200 -
+2025-05-30 21:28:18,494 - INFO - 127.0.0.1 - - [30/May/2025 21:28:18] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:28:18,522 - INFO - 127.0.0.1 - - [30/May/2025 21:28:18] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:28:25,674 - INFO - 127.0.0.1 - - [30/May/2025 21:28:25] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:28:33,508 - INFO - 127.0.0.1 - - [30/May/2025 21:28:33] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:28:34,766 - INFO - 127.0.0.1 - - [30/May/2025 21:28:34] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:28:34,992 - INFO - 127.0.0.1 - - [30/May/2025 21:28:34] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:28:36,558 - INFO - {"timestamp": "2025-05-30 21:28:36", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:28:36,599 - INFO - 127.0.0.1 - - [30/May/2025 21:28:36] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:37:05,691 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:37:05,693 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:37:05,751 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:37:06,899 - WARNING -  * Debugger is active!
+2025-05-30 21:37:06,913 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:37:19,127 - INFO - 127.0.0.1 - - [30/May/2025 21:37:19] "GET / HTTP/1.1" 200 -
+2025-05-30 21:37:19,455 - INFO - 127.0.0.1 - - [30/May/2025 21:37:19] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:37:19,484 - INFO - 127.0.0.1 - - [30/May/2025 21:37:19] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:38:11,169 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:38:11,169 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:38:11,243 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:38:12,721 - WARNING -  * Debugger is active!
+2025-05-30 21:38:12,739 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:38:22,611 - INFO - 127.0.0.1 - - [30/May/2025 21:38:22] "GET / HTTP/1.1" 200 -
+2025-05-30 21:38:22,950 - INFO - 127.0.0.1 - - [30/May/2025 21:38:22] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:38:22,988 - INFO - 127.0.0.1 - - [30/May/2025 21:38:22] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:38:27,576 - INFO - 127.0.0.1 - - [30/May/2025 21:38:27] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:38:34,927 - INFO - 127.0.0.1 - - [30/May/2025 21:38:34] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:38:35,536 - INFO - 127.0.0.1 - - [30/May/2025 21:38:35] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:38:35,785 - INFO - {"timestamp": "2025-05-30 21:38:35", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:38:35,809 - INFO - 127.0.0.1 - - [30/May/2025 21:38:35] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:38:35,878 - INFO - {"timestamp": "2025-05-30 21:38:35", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:38:36,153 - INFO - 127.0.0.1 - - [30/May/2025 21:38:36] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:38:43,830 - INFO - 127.0.0.1 - - [30/May/2025 21:38:43] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:38:44,521 - INFO - 127.0.0.1 - - [30/May/2025 21:38:44] "GET /cache/extracted_1829 HTTP/1.1" 200 -
+2025-05-30 21:38:54,057 - INFO - 127.0.0.1 - - [30/May/2025 21:38:54] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:38:55,068 - INFO - {"timestamp": "2025-05-30 21:38:55", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:38:55,081 - INFO - 127.0.0.1 - - [30/May/2025 21:38:55] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:38:59,445 - INFO - 127.0.0.1 - - [30/May/2025 21:38:59] "GET /cache/extracted_144 HTTP/1.1" 200 -
+2025-05-30 21:39:04,760 - INFO - 127.0.0.1 - - [30/May/2025 21:39:04] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:39:05,686 - INFO - {"timestamp": "2025-05-30 21:39:05", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:39:05,725 - INFO - 127.0.0.1 - - [30/May/2025 21:39:05] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:39:12,171 - INFO - 127.0.0.1 - - [30/May/2025 21:39:12] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:39:16,437 - INFO - 127.0.0.1 - - [30/May/2025 21:39:16] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:39:31,543 - INFO - 127.0.0.1 - - [30/May/2025 21:39:31] "GET /cache/extracted_1579 HTTP/1.1" 200 -
+2025-05-30 21:39:31,617 - INFO - 127.0.0.1 - - [30/May/2025 21:39:31] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:39:51,268 - INFO - 127.0.0.1 - - [30/May/2025 21:39:51] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:39:51,603 - INFO - 127.0.0.1 - - [30/May/2025 21:39:51] "GET /cache/extracted_1834 HTTP/1.1" 200 -
+2025-05-30 21:39:58,869 - INFO - 127.0.0.1 - - [30/May/2025 21:39:58] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:40:00,020 - INFO - {"timestamp": "2025-05-30 21:40:00", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:40:00,054 - INFO - 127.0.0.1 - - [30/May/2025 21:40:00] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:40:09,615 - INFO - 127.0.0.1 - - [30/May/2025 21:40:09] "GET /cache/extracted_67 HTTP/1.1" 200 -
+2025-05-30 21:40:24,024 - INFO - 127.0.0.1 - - [30/May/2025 21:40:24] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:40:25,348 - INFO - {"timestamp": "2025-05-30 21:40:25", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:40:25,384 - INFO - 127.0.0.1 - - [30/May/2025 21:40:25] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:53:02,157 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 21:53:02,164 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 21:53:02,189 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:53:03,318 - WARNING -  * Debugger is active!
+2025-05-30 21:53:03,337 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:53:14,326 - INFO - 127.0.0.1 - - [30/May/2025 21:53:14] "GET / HTTP/1.1" 200 -
+2025-05-30 21:53:14,588 - INFO - 127.0.0.1 - - [30/May/2025 21:53:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-05-30 21:53:14,626 - INFO - 127.0.0.1 - - [30/May/2025 21:53:14] "GET /status HTTP/1.1" 200 -
+2025-05-30 21:53:24,082 - INFO - {"timestamp": "2025-05-30 21:53:24", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:53:24,136 - INFO - 127.0.0.1 - - [30/May/2025 21:53:24] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:53:30,288 - INFO - 127.0.0.1 - - [30/May/2025 21:53:30] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:53:30,532 - INFO - 127.0.0.1 - - [30/May/2025 21:53:30] "GET /cache/extracted_77 HTTP/1.1" 200 -
+2025-05-30 21:53:39,964 - INFO -  * Detected change in 'C:\\Users\\20825\\Desktop\\Web-Serach-Engine-master\\search-engine\\format_data.py', reloading
+2025-05-30 21:53:40,171 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 21:53:41,438 - WARNING -  * Debugger is active!
+2025-05-30 21:53:41,460 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 21:53:57,154 - INFO - 127.0.0.1 - - [30/May/2025 21:53:57] "GET /stats HTTP/1.1" 200 -
+2025-05-30 21:54:10,119 - INFO - 127.0.0.1 - - [30/May/2025 21:54:10] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:12,058 - INFO - {"timestamp": "2025-05-30 21:54:12", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:54:12,074 - INFO - 127.0.0.1 - - [30/May/2025 21:54:12] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:54:15,734 - INFO - 127.0.0.1 - - [30/May/2025 21:54:15] "GET /cache/extracted_25 HTTP/1.1" 200 -
+2025-05-30 21:54:21,014 - INFO - 127.0.0.1 - - [30/May/2025 21:54:21] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:29,751 - INFO - 127.0.0.1 - - [30/May/2025 21:54:29] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:31,122 - INFO - 127.0.0.1 - - [30/May/2025 21:54:31] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:33,276 - INFO - {"timestamp": "2025-05-30 21:54:33", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:54:33,322 - INFO - 127.0.0.1 - - [30/May/2025 21:54:33] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:54:40,846 - INFO - 127.0.0.1 - - [30/May/2025 21:54:40] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:54:41,120 - INFO - 127.0.0.1 - - [30/May/2025 21:54:41] "GET /cache/extracted_1834 HTTP/1.1" 200 -
+2025-05-30 21:54:45,672 - INFO - 127.0.0.1 - - [30/May/2025 21:54:45] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:46,440 - INFO - {"timestamp": "2025-05-30 21:54:46", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:54:46,476 - INFO - 127.0.0.1 - - [30/May/2025 21:54:46] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:54:53,485 - INFO - 127.0.0.1 - - [30/May/2025 21:54:53] "GET /cache/extracted_25 HTTP/1.1" 200 -
+2025-05-30 21:54:57,820 - INFO - 127.0.0.1 - - [30/May/2025 21:54:57] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:54:59,776 - INFO - 127.0.0.1 - - [30/May/2025 21:54:59] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:55:03,931 - INFO - 127.0.0.1 - - [30/May/2025 21:55:03] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:55:04,198 - INFO - 127.0.0.1 - - [30/May/2025 21:55:04] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:55:05,132 - INFO - {"timestamp": "2025-05-30 21:55:05", "query_type": "basic_search", "query_text": "深圳", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:55:05,156 - INFO - 127.0.0.1 - - [30/May/2025 21:55:05] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:55:13,119 - INFO - 127.0.0.1 - - [30/May/2025 21:55:13] "GET /cache/extracted_1834 HTTP/1.1" 200 -
+2025-05-30 21:55:13,207 - INFO - 127.0.0.1 - - [30/May/2025 21:55:13] "POST /log_click HTTP/1.1" 200 -
+2025-05-30 21:55:18,367 - INFO - 127.0.0.1 - - [30/May/2025 21:55:18] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 21:55:20,701 - INFO - {"timestamp": "2025-05-30 21:55:20", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 21:55:20,727 - INFO - 127.0.0.1 - - [30/May/2025 21:55:20] "POST /search HTTP/1.1" 200 -
+2025-05-30 21:55:40,221 - INFO - 127.0.0.1 - - [30/May/2025 21:55:40] "GET /stats HTTP/1.1" 200 -
+2025-05-30 22:02:02,769 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-05-30 22:02:02,784 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py', reloading
+2025-05-30 22:02:02,790 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-05-30 22:02:02,790 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-05-30 22:02:02,790 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-05-30 22:02:02,790 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-05-30 22:02:02,790 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-05-30 22:02:02,792 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\typing.py', reloading
+2025-05-30 22:02:02,792 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-05-30 22:02:02,794 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-05-30 22:02:02,796 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-05-30 22:02:02,796 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-05-30 22:02:02,802 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\datastructures\\headers.py', reloading
+2025-05-30 22:02:02,809 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-05-30 22:02:02,811 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-05-30 22:02:02,811 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-05-30 22:02:02,811 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\datetime.py', reloading
+2025-05-30 22:02:02,813 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\_pydatetime.py', reloading
+2025-05-30 22:02:02,847 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-05-30 22:02:02,851 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\config.py', reloading
+2025-05-30 22:02:02,866 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-05-30 22:02:02,870 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-05-30 22:02:02,873 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-05-30 22:02:02,877 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\_internal.py', reloading
+2025-05-30 22:02:02,881 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\werkzeug\\user_agent.py', reloading
+2025-05-30 22:02:02,898 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\__init__.py', reloading
+2025-05-30 22:02:02,900 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\signals.py', reloading
+2025-05-30 22:02:02,902 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\__init__.py', reloading
+2025-05-30 22:02:02,902 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\exceptions.py', reloading
+2025-05-30 22:02:02,908 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\hashlib.py', reloading
+2025-05-30 22:02:02,910 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\__init__.py', reloading
+2025-05-30 22:02:02,917 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\item.py', reloading
+2025-05-30 22:02:02,919 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\spiders\\__init__.py', reloading
+2025-05-30 22:02:02,921 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\adapter.py', reloading
+2025-05-30 22:02:02,923 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\itemadapter\\utils.py', reloading
+2025-05-30 22:02:02,929 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\utils\\trackref.py', reloading
+2025-05-30 22:02:02,931 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\re\\__init__.py', reloading
+2025-05-30 22:02:02,935 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\request\\__init__.py', reloading
+2025-05-30 22:02:02,937 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\settings\\__init__.py', reloading
+2025-05-30 22:02:02,946 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\utils\\log.py', reloading
+2025-05-30 22:02:02,948 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\twisted\\python\\failure.py', reloading
+2025-05-30 22:02:02,950 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scrapy\\http\\response\\__init__.py', reloading
+2025-05-30 22:02:02,955 - INFO -  * Detected change in 'C:\\Users\\20825\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\glob.py', reloading
+2025-05-30 22:02:03,453 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 22:02:04,837 - WARNING -  * Debugger is active!
+2025-05-30 22:02:04,851 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 22:15:03,167 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 22:15:03,167 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 22:15:03,197 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 22:15:04,895 - WARNING -  * Debugger is active!
+2025-05-30 22:15:04,921 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 22:15:14,919 - INFO - 127.0.0.1 - - [30/May/2025 22:15:14] "GET / HTTP/1.1" 200 -
+2025-05-30 22:15:15,216 - INFO - 127.0.0.1 - - [30/May/2025 22:15:15] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-05-30 22:15:24,254 - INFO - 127.0.0.1 - - [30/May/2025 22:15:24] "GET /get_preferences HTTP/1.1" 200 -
+2025-05-30 22:15:33,943 - INFO - {"timestamp": "2025-05-30 22:15:33", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 22:15:33,990 - INFO - 127.0.0.1 - - [30/May/2025 22:15:33] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:15:37,385 - INFO - 127.0.0.1 - - [30/May/2025 22:15:37] "GET /cache/extracted_26 HTTP/1.1" 200 -
+2025-05-30 22:30:22,747 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.132.149.244:5000
+2025-05-30 22:30:22,747 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 22:30:22,782 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-30 22:30:24,264 - WARNING -  * Debugger is active!
+2025-05-30 22:30:24,286 - INFO -  * Debugger PIN: 658-529-081
+2025-05-30 22:30:26,866 - INFO - 127.0.0.1 - - [30/May/2025 22:30:26] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:28,831 - INFO - {"timestamp": "2025-05-30 22:30:28", "query_type": "document_search", "query_text": "计算机", "results_count": 298, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:28,866 - INFO - 127.0.0.1 - - [30/May/2025 22:30:28] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:36,460 - INFO - {"timestamp": "2025-05-30 22:30:36", "query_type": "phrase_search", "query_text": "计算机", "results_count": 2, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:36,506 - INFO - 127.0.0.1 - - [30/May/2025 22:30:36] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:38,049 - INFO - 127.0.0.1 - - [30/May/2025 22:30:38] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:39,613 - INFO - 127.0.0.1 - - [30/May/2025 22:30:39] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:42,099 - INFO - {"timestamp": "2025-05-30 22:30:42", "query_type": "wildcard_search", "query_text": "计", "results_count": 58, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:42,139 - INFO - 127.0.0.1 - - [30/May/2025 22:30:42] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:44,092 - INFO - 127.0.0.1 - - [30/May/2025 22:30:44] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:46,150 - INFO - 127.0.0.1 - - [30/May/2025 22:30:46] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:47,984 - INFO - {"timestamp": "2025-05-30 22:30:47", "query_type": "wildcard_search", "query_text": "计*", "results_count": 58, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:48,026 - INFO - 127.0.0.1 - - [30/May/2025 22:30:48] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:49,533 - INFO - 127.0.0.1 - - [30/May/2025 22:30:49] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:50,526 - INFO - 127.0.0.1 - - [30/May/2025 22:30:50] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:50,814 - INFO - 127.0.0.1 - - [30/May/2025 22:30:50] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:51,721 - INFO - {"timestamp": "2025-05-30 22:30:51", "query_type": "wildcard_search", "query_text": "计？", "results_count": 0, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:51,768 - INFO - {"timestamp": "2025-05-30 22:30:51", "query_type": "wildcard_search", "query_text": "计？", "results_count": 0, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:51,798 - INFO - 127.0.0.1 - - [30/May/2025 22:30:51] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:51,810 - INFO - 127.0.0.1 - - [30/May/2025 22:30:51] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:30:54,456 - INFO - 127.0.0.1 - - [30/May/2025 22:30:54] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:30:58,536 - INFO - {"timestamp": "2025-05-30 22:30:58", "query_type": "wildcard_search", "query_text": "计*", "results_count": 58, "user_ip": "127.0.0.1"}
+2025-05-30 22:30:58,553 - INFO - 127.0.0.1 - - [30/May/2025 22:30:58] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:00,071 - INFO - 127.0.0.1 - - [30/May/2025 22:31:00] "GET /get_preferences HTTP/1.1" 200 -
+2025-05-30 22:31:07,582 - INFO - 127.0.0.1 - - [30/May/2025 22:31:07] "POST /clear_preferences HTTP/1.1" 200 -
+2025-05-30 22:31:09,117 - INFO - 127.0.0.1 - - [30/May/2025 22:31:09] "GET /get_preferences HTTP/1.1" 200 -
+2025-05-30 22:31:10,632 - INFO - 127.0.0.1 - - [30/May/2025 22:31:10] "GET /stats HTTP/1.1" 200 -
+2025-05-30 22:31:16,649 - INFO - 127.0.0.1 - - [30/May/2025 22:31:16] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:31:17,538 - INFO - 127.0.0.1 - - [30/May/2025 22:31:17] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:31:19,620 - INFO - {"timestamp": "2025-05-30 22:31:19", "query_type": "wildcard_search", "query_text": "计算机", "results_count": 2, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:19,642 - INFO - 127.0.0.1 - - [30/May/2025 22:31:19] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:21,398 - INFO - {"timestamp": "2025-05-30 22:31:21", "query_type": "wildcard_search", "query_text": "计算机", "results_count": 2, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:21,448 - INFO - 127.0.0.1 - - [30/May/2025 22:31:21] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:24,590 - INFO - {"timestamp": "2025-05-30 22:31:24", "query_type": "basic_search", "query_text": "计算机", "results_count": 0, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:24,606 - INFO - 127.0.0.1 - - [30/May/2025 22:31:24] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:29,415 - INFO - {"timestamp": "2025-05-30 22:31:29", "query_type": "document_search", "query_text": "计算机", "results_count": 298, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:29,431 - INFO - 127.0.0.1 - - [30/May/2025 22:31:29] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:37,580 - INFO - 127.0.0.1 - - [30/May/2025 22:31:37] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:31:38,601 - INFO - 127.0.0.1 - - [30/May/2025 22:31:38] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:31:39,979 - INFO - 127.0.0.1 - - [30/May/2025 22:31:39] "POST /search_suggestions HTTP/1.1" 200 -
+2025-05-30 22:31:41,014 - INFO - {"timestamp": "2025-05-30 22:31:41", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:41,024 - INFO - {"timestamp": "2025-05-30 22:31:41", "query_type": "basic_search", "query_text": "天津", "results_count": 10, "user_ip": "127.0.0.1"}
+2025-05-30 22:31:41,046 - INFO - 127.0.0.1 - - [30/May/2025 22:31:41] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:41,072 - INFO - 127.0.0.1 - - [30/May/2025 22:31:41] "POST /search HTTP/1.1" 200 -
+2025-05-30 22:31:47,253 - INFO - 127.0.0.1 - - [30/May/2025 22:31:47] "GET /stats HTTP/1.1" 200 -

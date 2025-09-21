@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+  <title>就业网、智慧就业平台、大学生就业网、就业指导中心、招聘系统、就业数据分析系统</title>
+  <meta name="description" content="就业网、智慧就业平台、大学生就业网、就业指导中心、招聘系统、就业数据分析系统、北京孔博数据科技有限公司"/>
+  <meta name="Keywords" content="就业网、智慧就业平台、大学生就业网、就业指导中心、招聘系统、就业数据分析系统、北京孔博数据科技有限公司"/>
+<script>
+</script>
+
+</head>
+<link href="css/index.css" rel="stylesheet">
+<link href="js/bootstrap-3.3.7-dist/css/bootstrap.css" rel="stylesheet">
+
+<body>
+<div class="m_nav" style="height: 68px;">
+  <div class="m_ziti">
+    <div class="yijiuye"><img src="img/ziti.png" ></div>
+    <div><img src="img/ziti2.png"></div>
+  </div>
+  <div class="dropdown m_btn" style="">
+    <button class="btn btn-default dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+      <span class="glyphicon glyphicon-menu-hamburger" aria-hidden="true"></span>
+      <!--      <span class="caret"></span>-->
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenu1"  style="left: -200%;top: 80%;width: 200px" >
+      <li><a href="index.html" style="color: #78E3FE">首页</a></li>
+      <li><a href="product.html" >产品介绍</a></li>
+      <li><a href="custom.html">合作高校</a></li>
+      <li><a href="news.html">最新资讯</a></li>
+      <li><a href="about.html">关于我们</a></li>
+      <li><a href="demo.html">产品演示</a></li>
+    </ul>
+  </div>
+</div>
+<div class="nav">
+  <ul>
+    <li class="ziti">
+      <div class="yijiuye"><img src="img/ziti.png" ></div>
+      <div class="rnag"><img src="img/ziti2.png"></div>
+    </li>
+    <li><a href=""style="color: #78E3FE">首页</a></li>
+    <li><a href="product.html" >产品介绍</a></li>
+    <li><a href="custom.html">合作高校</a></li>
+    <li><a href="news.html">最新资讯</a></li>
+    <li><a href="about.html">关于我们</a></li>
+    <li><a href="demo.html">产品演示</a></li>
+  </ul>
+</div>
+<div class="in_lead">
+  <div class="in_lead_img">
+    <img src="img/indexNav.jpg">
+  </div>
+</div>
+<div class="bodys">
+  <div class="listImg" style="background: #f7f7f7">
+    <div class="in_list">
+      <div class="in_title">智慧一体化就业网</div>
+      <div class="in_con">学生、教师、用人单位智慧就业网、微信服务号一体化应用</div>
+      <div class="in_img "><img src="img/index_2.png"></div>
+    </div>
+  </div>
+  <div class="gray listImg">
+    <div class="in_list">
+      <div class="in_title">精准就业信息推送</div>
+      <div class="in_con">根据学生浏览职位情况、就业意向，学院、学历、专业自动匹配就业信息精准向学生推送</div>
+      <div class="in_img"><img src="img/con1.png"></div>
+    </div>
+  </div>
+  <div class="listImg" >
+    <div class="in_list">
+      <div class="in_title">就业全过程管理</div>
+      <div class="in_con">学生、院系、校就业中心就业管理全过程参于、全过程管理</div>
+      <div class="in_img" ><img src="img/index_nav.png"  style="width: 900px"></div>
+    </div>
+  </div>
+  <div class="gray listImg">
+    <div class="in_list">
+      <div class="in_title">招聘全过程管理</div>
+      <div class="in_con">用人单位、院系、校就业中心招聘管理全过程参于、全过程管</div>
+      <div class="in_img"><img src="img/index3.png"></div>
+    </div>
+  </div>
+  <div class="listImg">
+    <div class="in_list">
+      <div class="in_title">就业大数据监测分析</div>
+      <div class="in_con">用人单位、学生问卷调查、就业情况监测、就业分析工具、就业数据统计、就业质量年报</div>
+      <div class="in_img" style="height: 350px"><img src="img/introduce.jpg"></div>
+    </div>
+  </div>
+</div>
+<div class="foot">
+  <div class="left">
+    <div>联系我们</div>
+    <div>地址：北京市.丰台区.丰台科技园华夏幸福创新中心B座7层</div>
+    <div>电话：13718817511</div>
+    <div>邮箱：service@bysxx.com</div>
+    <div><a href='https://sj.zol.com.cn/' target='_blank'>ZOL手机应用</a></div> 
+ </div>
+  <div class="right">
+    <div >官方微信</div>
+    <div><img src="img/code.png"></div>
+  </div>
+  <div class="copyright">©2020 bysxx.com  All Rights Reserved  京ICP备19047515号-1</div>
+</div>
+</body>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/bootstrap-3.3.7-dist/js/bootstrap.js"></script>
+<script>
+  setTimeout(function () {
+    $("html").css("display","block")
+  },100)
+  $(function () {
+    let width = $(window).width();
+
+    if (width<=1275){
+      $(".s_nav").hide();
+      $(".getJob ").siblings().show()
+    }else {
+      $(".s_nav").show();
+
+    }
+    if (width<1440){
+      $(".nav").hide()
+    }else {
+      $(".m_nav").hide()
+    }
+  })
+
+</script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?85c28920835e58f7c4da2e5569b01c62";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</html>

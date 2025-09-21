@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- 关闭移动端输入框聚焦 user-scalable=no -->
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1.0,user-scalable=no"
+    />
+    <!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"> -->
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta
+      http-equiv="cache-control"
+      content="no-cache, no-store, must-revalidate"
+    />
+    <link rel="icon" href="/favicon.ico" />
+    <title>浙江大学就业服务平台</title>
+  <link href="/js/0.1748332730231.js" rel="prefetch"><link href="/js/1.1748332730231.js" rel="prefetch"><link href="/js/10.1748332730231.js" rel="prefetch"><link href="/js/11.1748332730231.js" rel="prefetch"><link href="/js/12.1748332730231.js" rel="prefetch"><link href="/js/13.1748332730231.js" rel="prefetch"><link href="/js/14.1748332730231.js" rel="prefetch"><link href="/js/15.1748332730231.js" rel="prefetch"><link href="/js/16.1748332730231.js" rel="prefetch"><link href="/js/17.1748332730231.js" rel="prefetch"><link href="/js/18.1748332730231.js" rel="prefetch"><link href="/js/19.1748332730231.js" rel="prefetch"><link href="/js/2.1748332730231.js" rel="prefetch"><link href="/js/20.1748332730231.js" rel="prefetch"><link href="/js/21.1748332730231.js" rel="prefetch"><link href="/js/22.1748332730231.js" rel="prefetch"><link href="/js/23.1748332730231.js" rel="prefetch"><link href="/js/24.1748332730231.js" rel="prefetch"><link href="/js/25.1748332730231.js" rel="prefetch"><link href="/js/26.1748332730231.js" rel="prefetch"><link href="/js/27.1748332730231.js" rel="prefetch"><link href="/js/28.1748332730231.js" rel="prefetch"><link href="/js/29.1748332730231.js" rel="prefetch"><link href="/js/3.1748332730231.js" rel="prefetch"><link href="/js/30.1748332730231.js" rel="prefetch"><link href="/js/31.1748332730231.js" rel="prefetch"><link href="/js/32.1748332730231.js" rel="prefetch"><link href="/js/33.1748332730231.js" rel="prefetch"><link href="/js/34.1748332730231.js" rel="prefetch"><link href="/js/35.1748332730231.js" rel="prefetch"><link href="/js/36.1748332730231.js" rel="prefetch"><link href="/js/37.1748332730231.js" rel="prefetch"><link href="/js/38.1748332730231.js" rel="prefetch"><link href="/js/39.1748332730231.js" rel="prefetch"><link href="/js/4.1748332730231.js" rel="prefetch"><link href="/js/40.1748332730231.js" rel="prefetch"><link href="/js/41.1748332730231.js" rel="prefetch"><link href="/js/42.1748332730231.js" rel="prefetch"><link href="/js/43.1748332730231.js" rel="prefetch"><link href="/js/44.1748332730231.js" rel="prefetch"><link href="/js/45.1748332730231.js" rel="prefetch"><link href="/js/46.1748332730231.js" rel="prefetch"><link href="/js/47.1748332730231.js" rel="prefetch"><link href="/js/48.1748332730231.js" rel="prefetch"><link href="/js/49.1748332730231.js" rel="prefetch"><link href="/js/5.1748332730231.js" rel="prefetch"><link href="/js/50.1748332730231.js" rel="prefetch"><link href="/js/51.1748332730231.js" rel="prefetch"><link href="/js/52.1748332730231.js" rel="prefetch"><link href="/js/53.1748332730231.js" rel="prefetch"><link href="/js/54.1748332730231.js" rel="prefetch"><link href="/js/55.1748332730231.js" rel="prefetch"><link href="/js/56.1748332730231.js" rel="prefetch"><link href="/js/57.1748332730231.js" rel="prefetch"><link href="/js/58.1748332730231.js" rel="prefetch"><link href="/js/59.1748332730231.js" rel="prefetch"><link href="/js/6.1748332730231.js" rel="prefetch"><link href="/js/60.1748332730231.js" rel="prefetch"><link href="/js/61.1748332730231.js" rel="prefetch"><link href="/js/62.1748332730231.js" rel="prefetch"><link href="/js/63.1748332730231.js" rel="prefetch"><link href="/js/64.1748332730231.js" rel="prefetch"><link href="/js/65.1748332730231.js" rel="prefetch"><link href="/js/66.1748332730231.js" rel="prefetch"><link href="/js/67.1748332730231.js" rel="prefetch"><link href="/js/68.1748332730231.js" rel="prefetch"><link href="/js/69.1748332730231.js" rel="prefetch"><link href="/js/7.1748332730231.js" rel="prefetch"><link href="/js/70.1748332730231.js" rel="prefetch"><link href="/js/71.1748332730231.js" rel="prefetch"><link href="/js/72.1748332730231.js" rel="prefetch"><link href="/js/73.1748332730231.js" rel="prefetch"><link href="/js/74.1748332730231.js" rel="prefetch"><link href="/js/75.1748332730231.js" rel="prefetch"><link href="/js/76.1748332730231.js" rel="prefetch"><link href="/js/77.1748332730231.js" rel="prefetch"><link href="/js/78.1748332730231.js" rel="prefetch"><link href="/js/79.1748332730231.js" rel="prefetch"><link href="/js/8.1748332730231.js" rel="prefetch"><link href="/js/80.1748332730231.js" rel="prefetch"><link href="/js/81.1748332730231.js" rel="prefetch"><link href="/js/82.1748332730231.js" rel="prefetch"><link href="/js/83.1748332730231.js" rel="prefetch"><link href="/js/84.1748332730231.js" rel="prefetch"><link href="/js/85.1748332730231.js" rel="prefetch"><link href="/js/86.1748332730231.js" rel="prefetch"><link href="/js/87.1748332730231.js" rel="prefetch"><link href="/js/88.1748332730231.js" rel="prefetch"><link href="/js/89.1748332730231.js" rel="prefetch"><link href="/js/9.1748332730231.js" rel="prefetch"><link href="/js/90.1748332730231.js" rel="prefetch"><link href="/js/91.1748332730231.js" rel="prefetch"><link href="/js/app.1748332730231.js" rel="preload" as="script"><link href="/js/chunk-vendors.1748332730231.js" rel="preload" as="script"></head>
+
+  <script>
+    if (!!window.ActiveXObject || "ActiveXObject" in window) {
+      //判断是否IE浏览器
+      var str =
+        "为了您更好地访问网站内容，推荐您使用Chrome浏览器、360浏览器极速模式，不要使用IE或者其他浏览器的兼容模式。";
+      document.writeln(
+        "<pre style='text-align:center;color:#fff;height:32px;border:0;position:fixed;top:0;left:0;width:100%;z-index:1234;background-color:#2651ba;'>" +
+          "<h2 style='margin-bottom:0'><strong>" +
+          str +
+          "<br/></strong></h2></pre>"
+      );
+    }
+  </script>
+
+  <body>
+    <noscript>
+      <strong
+        >We're sorry but 91JOB doesn't work
+        properly without JavaScript enabled. Please enable it to
+        continue.</strong
+      >
+    </noscript>
+    <div id="app">
+      <style>
+        html[data-theme="dark"] .app-loading {
+          background-color: #2c344a;
+        }
+
+        html[data-theme="dark"] .app-loading .app-loading-title {
+          color: rgb(255 255 255 / 85%);
+        }
+
+        .app-loading {
+          display: flex;
+          width: 100%;
+          height: 100%;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          background-color: #f4f7f9;
+        }
+
+        .app-loading .app-loading-wrap {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          display: flex;
+          transform: translate3d(-50%, -50%, 0);
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+        }
+
+        .app-loading .dots {
+          display: flex;
+          padding: 98px;
+          justify-content: center;
+          align-items: center;
+        }
+
+        .app-loading .app-loading-title {
+          display: flex;
+          margin-top: 30px;
+          font-size: 24px;
+          color: rgb(0 0 0 / 85%);
+          justify-content: center;
+          align-items: center;
+        }
+
+        .app-loading .app-loading-logo {
+          display: block;
+          width: 90px;
+          margin: 0 auto;
+          /* margin-bottom: 20px; */
+        }
+
+        .dot {
+          position: relative;
+          display: inline-block;
+          width: 48px;
+          height: 48px;
+          margin-top: 30px;
+          font-size: 32px;
+          transform: rotate(45deg);
+          box-sizing: border-box;
+          animation: antRotate 1.2s infinite linear;
+        }
+
+        .dot i {
+          position: absolute;
+          display: block;
+          width: 20px;
+          height: 20px;
+          background-color: #0065cc;
+          border-radius: 100%;
+          opacity: 30%;
+          transform: scale(0.75);
+          animation: antSpinMove 1s infinite linear alternate;
+          transform-origin: 50% 50%;
+        }
+
+        .dot i:nth-child(1) {
+          top: 0;
+          left: 0;
+        }
+
+        .dot i:nth-child(2) {
+          top: 0;
+          right: 0;
+          animation-delay: 0.4s;
+        }
+
+        .dot i:nth-child(3) {
+          right: 0;
+          bottom: 0;
+          animation-delay: 0.8s;
+        }
+
+        .dot i:nth-child(4) {
+          bottom: 0;
+          left: 0;
+          animation-delay: 1.2s;
+        }
+
+        @keyframes antRotate {
+          to {
+            transform: rotate(405deg);
+          }
+        }
+
+        @-webkit-keyframes antRotate {
+          to {
+            transform: rotate(405deg);
+          }
+        }
+
+        @keyframes antSpinMove {
+          to {
+            opacity: 100%;
+          }
+        }
+
+        @-webkit-keyframes antSpinMove {
+          to {
+            opacity: 100%;
+          }
+        }
+      </style>
+      <div class="app-loading">
+        <div class="app-loading-wrap">
+          <div class="app-loading-dots">
+            <span class="dot dot-spin"><i></i><i></i><i></i><i></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script type="text/javascript" src="/js/chunk-vendors.1748332730231.js"></script><script type="text/javascript" src="/js/app.1748332730231.js"></script></body>
+</html>

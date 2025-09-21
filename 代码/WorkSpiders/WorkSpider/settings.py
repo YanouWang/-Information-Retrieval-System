@@ -1,0 +1,43 @@
+BOT_NAME = 'WorkSpider'
+
+SPIDER_MODULES = ['WorkSpider.spiders']
+NEWSPIDER_MODULE = 'WorkSpider.spiders'
+
+USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+
+# 日志级别
+LOG_LEVEL = 'INFO'
+ROBOTSTXT_OBEY = False
+
+# 超大规模网页爬取设置
+CONCURRENT_REQUESTS = 64  # 大幅增加并发
+CONCURRENT_REQUESTS_PER_DOMAIN = 16
+CONCURRENT_REQUESTS_PER_IP = 16
+
+# 大幅减少延迟，加快爬取速度
+DOWNLOAD_DELAY = 0.1
+RANDOMIZE_DOWNLOAD_DELAY = True
+AUTOTHROTTLE_ENABLED = True
+AUTOTHROTTLE_START_DELAY = 0.1
+AUTOTHROTTLE_MAX_DELAY = 1
+AUTOTHROTTLE_TARGET_CONCURRENCY = 8.0
+
+# 爬取控制
+CLOSESPIDER_PAGECOUNT = 100000  # 爬取10万个页面
+DEPTH_LIMIT = 50  # 增加深度限制
+DOWNLOAD_TIMEOUT = 10  # 减少超时时间
+
+# 内存优化
+REACTOR_THREADPOOL_MAXSIZE = 50
+
+# 管道设置
+ITEM_PIPELINES = {
+    'WorkSpider.pipelines.JsonWriterPipeline': 300,
+}
+
+# 重试设置
+RETRY_TIMES = 1  # 减少重试次数，加快速度
+RETRY_HTTP_CODES = [500, 502, 503, 504, 408, 429]
+
+# 去重设置
+DUPEFILTER_DEBUG = False
